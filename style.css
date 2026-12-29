@@ -217,26 +217,22 @@ hr {
 .screenshots {
     clear: left;
     display: flex;
-    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
 }
 
-.screenshots img {
-    flex: 0 1 269px;
-    min-width: 0;
+.screenshots .item {
+    float: none;
+    padding: 0;
+    margin: 0;
+}
+
+.screenshots .item img {
+    display: block;
+    box-sizing: border-box;
     height: auto;
-    align-self: flex-start;
     border-radius: 12px;
-}
-
-@media screen and (max-width: 920px) {
-    .screenshots {
-        overflow-x: auto;
-    }
-
-    .screenshots img {
-        flex: 0 0 240px;
-        width: 240px;
-    }
 }
 
 .sectionitem {
