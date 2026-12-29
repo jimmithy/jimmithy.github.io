@@ -214,6 +214,24 @@ hr {
     margin-bottom: 20px;
 }
 
+.screenshots {
+    clear: left;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.screenshots img {
+    width: 192px;
+    border-radius: 12px;
+}
+
+@media screen and (min-width: 921px) {
+    .screenshots img {
+        width: 236px;
+    }
+}
+
 .sectionitem {
     max-width: 100%;
     min-width: 400px;
