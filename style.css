@@ -217,18 +217,25 @@ hr {
 .screenshots {
     clear: left;
     display: flex;
-    flex-wrap: wrap;
     gap: 16px;
 }
 
 .screenshots img {
-    width: 192px;
+    flex: 0 1 269px;
+    min-width: 0;
+    height: auto;
+    align-self: flex-start;
     border-radius: 12px;
 }
 
-@media screen and (min-width: 921px) {
+@media screen and (max-width: 920px) {
+    .screenshots {
+        overflow-x: auto;
+    }
+
     .screenshots img {
-        width: 236px;
+        flex: 0 0 240px;
+        width: 240px;
     }
 }
 
